@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: #16161a;">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <style>
+
+    </style>
+
+    <header>
+        <h1>ALOK CHAUDHARY</h1>
+        <div class="photo"><img src="my photo.jpg" alt="My Photo" width="200" height="200" /></div>
+        <h6 style="color:#f0ffff;">Aspiring software developer</h6>
+    </header>
+
+    <div class="section">
+        <h2 id="objective"> Objective</h2>
+        <p id="para">
+            <li style="color: #f0ffff;">To secure a challenging position as a Software Developer where I can leverage my
+                skills in web development, problem-solving, and continuous learning to contribute to innovative projects
+                and grow both personally and professionally.
+        </p>
+    </div>
+
+    <div id="education">
+        <h2 id="edu"> Education</h2>
+        <p id="p">
+        <ol type="I">
+            <li style="color: #f0ffff;">B.Tech in CSE <br>
+                GLA University, 2023–2027<br>
+                CGPA: 7.02
+                </p>
+                <p id="school">
+            <li style="color: #f0ffff;"> Class 12<sup>th</sup> - 84% CBSE <br>
+                Class 10<sup>th</sup> - 84% CBSE
+                </p>
+        </ol>
+    </div>
+
+    <div class="skills">
+        <div id="Skills">
+            <h2> Skills </h2>
+        </div>
+        <div id="lang">
+
+            <li>JAVA </li>
+            <li>PYTHON</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JAVASCRIPT</li>
+            <li>GEN AI</li>
+            <li>DSA</li>
+
+        </div>
+    </div>
+
+
+    <div>
+        <h2 style="color: #f56600;" id="personalinfo"> PERSONAL INFORMATION </h2>
+        <div id="persona">
+            <UL>
+                <li> Name: Alok Chaudhary </li>
+                <li>contact: 9528152515</li>
+                <li>email: alokkuntal2005@gmail.com</li>
+                <li>college:GLA University MATHURA</li>
+                <li>Address: Nagla Ratu , Post: Sonkh , District: Mathura</li>
+                <li>Coarse : B Tech 2023-2027</li>
+                <li>Branch: Computer Science and Applications</li>
+            </UL>
+        </div>
+
+    </div>
+
+    <div>
+        <h2 style="color: #f56600;" id="certifications"> Certifications</h2>
+        <div id="certi">
+            <UL>
+                <li> GEN AI Course : Coding Blocks </li>
+                <li> Java Certification :Infosys </li>
+                <li> Leetcode : 100+ questions </li>
+                <li> NPTEL: Introduction to Environmental Studies </li>
+            </UL>
+        </div>
+    </div>
+    <section id="projects">
+
+        <h1 style="color: #f56600; text-align: center;" class="pr">Projects</h1>
+        <div class="project">
+            <h3 style="color: #f0ffff;">
+                <li>Amazon Website Clone </li>
+            </h3>
+            <a href="https://github.com/alokchaudhary08/CLONES" target="_blank"> View Project</a>
+        </div>
+        <div class="project">
+            <h3 style="color: #f0ffff;">
+                <li>CodeBattle – Dev Tools Dashboard </li>
+            </h3>
+            <a href="https://github.com/alokchaudhary08/CODEBATTLE-DASHBOARD" target="_blank">View Project</a>
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <div class="cntm">
+            <h1 style="color: #f56600;text-align: center;" class="cnt">Contact Me</h1>
+        </div>
+        <div class="links">
+            <p>GitHub: <a href="https://github.com/alokchaudhary08 " target="_blank">github.com/alok</a></p>
+            <p>linkedin: <a href="https://www.linkedin.com/in/alok-chaudhary-71850b329/"
+                    target="_blank">linkedin/alok</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Alok Chaudhary. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("scroll", () => {
+            document.querySelectorAll("#objective, #edu, #Skills, #personalinfo, #certifications, .pr, .links, .cntm")
+                .forEach(el => {
+                    const rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight - 100) {
+                        el.classList.add("show");
+                    }
+                });
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>
